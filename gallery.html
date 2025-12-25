@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - DevForce | Custom Software Development</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========== NAVIGATION ========== -->
+    <nav>
+        <a href="index.html" class="nav-logo">DevForce</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-cta" onclick="window.location.href='contact.html'">Get Free Consultation</button>
+    </nav>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero">
+        <h1>Our Portfolio</h1>
+        <p>Real projects, real results, real impact. Meet our latest launches.</p>
+    </section>
+
+    <!-- ========== PORTFOLIO GRID ========== -->
+    <section class="page-content">
+            <!-- ========== PORTFOLIO INTRO ========== -->
+            <section class="page-content" style="background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%); padding: 4rem 2rem; margin-bottom: 2rem;">
+                <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                    <div>
+                        <h2>Our Recent Work</h2>
+                        <p>Browse a selection of recent projects we've delivered. Each one is a testament to our commitment to quality, innovation, and client success.</p>
+                        <ul class="solution-list" style="margin-top: 2rem;">
+                            <li>End-to-end projects shipped on time and on budget</li>
+                            <li>Cutting-edge tech stacks (React, Node, AI/ML, Cloud)</li>
+                            <li>Average project duration: 8-12 weeks</li>
+                            <li>98% client satisfaction rate</li>
+                            <li>Full code ownership transferred to clients</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="images.img/кус.png" alt="Portfolio Projects" style="width: 100%; border-radius: 12px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);">
+                    </div>
+                </div>
+            </section>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="images.img/fin.png" alt="FinVest Dashboard">
+                </div>
+                <div class="portfolio-info">
+                    <h3>FinVest</h3>
+                    <p>AI-powered investment analytics platform for startups.</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">AI/ML</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=400&q=80" alt="DataFlow Mobile">
+                </div>
+                <div class="portfolio-info">
+                    <h3>DataFlow</h3>
+                    <p>Mobile app for real-time data synchronization and analytics.</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Mobile</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80" alt="CloudSync Platform">
+                </div>
+                <div class="portfolio-info">
+                    <h3>CloudSync</h3>
+                    <p>Enterprise cloud storage and collaboration platform.</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">AWS</span>
+                        <span class="tag">Microservices</span>
+                        <span class="tag">Cloud</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="images.img/ideogram-v3.0_AutoBot_Workflow_automation_platform_with_AI-powered_process_mining._созда-0.jpg" alt="AutoBot Platform">
+                </div>
+                <div class="portfolio-info">
+                    <h3>AutoBot</h3>
+                    <p>Workflow automation platform with AI-powered process mining.</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">AI</span>
+                        <span class="tag">Automation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="images.img/pay.jpg" alt="PayFlow App">
+                </div>
+                <div class="portfolio-info">
+                    <h3>PayFlow</h3>
+                    <p>Mobile fintech app for instant cross-border payments.</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">Stripe API</span>
+                        <span class="tag">FinTech</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <img src="images.img/ana.jpg" alt="Nexus Analytics">
+                </div>
+                <div class="portfolio-info">
+                    <h3>Nexus Analytics</h3>
+                    <p>Advanced analytics dashboard with machine learning predictions.</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>Ready to Build Your Next Project?</h2>
+            <p>Let's create something amazing together.</p>
+            <button class="btn-primary" onclick="window.location.href='contact.html'" style="width: auto; padding: 1rem 3rem;">Start Now</button>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>DevForce</h3>
+                <p>Custom software development for startups and growing companies. Ship fast. Stay lean. Scale smart.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">Mobile Apps</a></li>
+                    <li><a href="services.html">AI & Automation</a></li>
+                    <li><a href="services.html">Cloud Solutions</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="gallery.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">NDA</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 DevForce. All rights reserved. | Trusted by 50+ startups worldwide.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+<footer>© 2025 PrintMaster 3D. Все права защищены.</footer>
+</body>
+</html>

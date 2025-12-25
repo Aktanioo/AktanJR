@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - DevForce | Get Your Free Consultation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========== NAVIGATION ========== -->
+    <nav>
+        <a href="index.html" class="nav-logo">DevForce</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-cta" onclick="window.location.href='contact.html'">Get Free Consultation</button>
+    </nav>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero">
+        <h1>Let's Build Something Great</h1>
+        <p>Tell us about your project and let's discuss how DevForce can help you ship faster.</p>
+    </section>
+
+    <!-- ========== CONTACT FORM ========== -->
+    <section class="page-content">
+<div style="
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #f8fbff, #eef6ff);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 102, 255, 0.15);
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+">
+
+    <h2 style="
+        text-align: center;
+        margin-bottom: 10px;
+        color: #0a2540;
+        font-size: 28px;
+    ">
+        Contact Us
+    </h2>
+
+    <p style="
+        text-align: center;
+        margin-bottom: 30px;
+        color: #4f6b88;
+        font-size: 16px;
+    ">
+        Tell us about your project and we’ll get back within 24 hours
+    </p>
+
+    <form onsubmit="event.preventDefault(); alert('Thank you for reaching out! We\'ll contact you within 24 hours.'); this.reset();">
+
+        <!-- Name -->
+        <div style="margin-bottom: 20px;">
+            <label style="display:block; margin-bottom:6px; color:#0a2540; font-weight:600;">
+                Your Name *
+            </label>
+            <input type="text" required placeholder="Alex Kumar"
+                style="
+                    width:100%;
+                    padding:14px 16px;
+                    border-radius:10px;
+                    border:1px solid #cfe0ff;
+                    outline:none;
+                    font-size:15px;
+                ">
+        </div>
+
+        <!-- Email -->
+        <div style="margin-bottom: 20px;">
+            <label style="display:block; margin-bottom:6px; color:#0a2540; font-weight:600;">
+                Work Email *
+            </label>
+            <input type="email" required placeholder="alex@company.com"
+                style="
+                    width:100%;
+                    padding:14px 16px;
+                    border-radius:10px;
+                    border:1px solid #cfe0ff;
+                    outline:none;
+                    font-size:15px;
+                ">
+        </div>
+
+        <!-- Company + Phone -->
+        <div style="display:flex; gap:16px; margin-bottom:20px;">
+            <input type="text" placeholder="Company"
+                style="
+                    flex:1;
+                    padding:14px 16px;
+                    border-radius:10px;
+                    border:1px solid #cfe0ff;
+                    outline:none;
+                    font-size:15px;
+                ">
+
+            <input type="tel" placeholder="+1 (555) 123-4567"
+                style="
+                    flex:1;
+                    padding:14px 16px;
+                    border-radius:10px;
+                    border:1px solid #cfe0ff;
+                    outline:none;
+                    font-size:15px;
+                ">
+        </div>
+
+        <!-- Project -->
+        <div style="margin-bottom: 25px;">
+            <label style="display:block; margin-bottom:6px; color:#0a2540; font-weight:600;">
+                Tell Us About Your Project *
+            </label>
+            <textarea required placeholder="E.g., Building an AI-powered analytics tool..."
+                style="
+                    width:100%;
+                    min-height:120px;
+                    padding:14px 16px;
+                    border-radius:12px;
+                    border:1px solid #cfe0ff;
+                    outline:none;
+                    resize:vertical;
+                    font-size:15px;
+                "></textarea>
+        </div>
+
+        <!-- Button -->
+        <button type="submit"
+            style="
+                width:100%;
+                padding:16px;
+                border:none;
+                border-radius:12px;
+                background: linear-gradient(135deg, #1a73ff, #4da3ff);
+                color:white;
+                font-size:16px;
+                font-weight:600;
+                cursor:pointer;
+                box-shadow: 0 10px 25px rgba(26,115,255,0.4);
+            "
+            onmouseover="this.style.opacity='0.9'"
+            onmouseout="this.style.opacity='1'"
+        >
+            🚀 Submit Request
+        </button>
+
+    </form>
+</div>
+
+
+                <div class="form-group">
+                    <label for="timeline">Timeline</label>
+                    <select id="timeline" name="timeline" style="width: 100%; padding: 0.8rem; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 0.95rem;">
+                        <option value="">Select Timeline</option>
+                        <option value="asap">ASAP (Weeks)</option>
+                        <option value="1-2months">1-2 Months</option>
+                        <option value="2-3months">2-3 Months</option>
+                        <option value="flexible">Flexible</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Budget Range (USD)</label>
+                    <select id="budget" name="budget" style="width: 100%; padding: 0.8rem; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 0.95rem;">
+                        <option value="">Select Budget</option>
+                        <option value="10-25k">$10K - $25K</option>
+                        <option value="25-50k">$25K - $50K</option>
+                        <option value="50-100k">$50K - $100K</option>
+                        <option value="100k+">$100K+</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label style="display: flex; gap: 0.5rem; align-items: center;">
+                        <input type="checkbox" name="subscribe" style="width: auto;" checked>
+                        <span>Send me updates on new services and case studies</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit" style="background: linear-gradient(135deg, #00e5ff, #00bcd4); color: white; margin-top: 2rem;">Get Free Consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== INFO SECTION ========== -->
+    <section class="page-content" style="background: #fafafa; padding: 4rem 2rem; margin-top: 4rem;">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem;">
+            <div style="text-align: center;">
+                <h3 style="color: #00e5ff; font-size: 1.3rem; margin-bottom: 0.5rem;">📧 Email</h3>
+                <p style="color: #666;">hello@devforce.io</p>
+            </div>
+            <div style="text-align: center;">
+                <h3 style="color: #00e5ff; font-size: 1.3rem; margin-bottom: 0.5rem;">📞 Phone</h3>
+                <p style="color: #666;">+1 (555) 123-4567</p>
+            </div>
+            <div style="text-align: center;">
+                <h3 style="color: #00e5ff; font-size: 1.3rem; margin-bottom: 0.5rem;">⏱️ Response Time</h3>
+                <p style="color: #666;">24 hours or less</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+        <!-- ========== CONSULTATION BENEFITS ========== -->
+        <section style="background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%); padding: 4rem 2rem; margin: 0 0 4rem 0; border-radius: 12px;">
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="Team Consultation" style="width: 100%; border-radius: 12px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);">
+                </div>
+                <div>
+                    <h2>Free 30-Minute Consultation</h2>
+                    <p>Before we build anything, let's talk. Our team will:</p>
+                    <ul class="solution-list">
+                        <li>Understand your project goals and business model</li>
+                        <li>Assess technical requirements and best approach</li>
+                        <li>Provide realistic timeline and cost estimation</li>
+                        <li>Suggest tech stack and architecture strategy</li>
+                        <li>Answer all your questions about our process</li>
+                    </ul>
+                    <p style="margin-top: 2rem; color: #666; font-size: 0.95rem;"><strong>No sales pitch. No pressure. Just honest advice on what's possible for your project.</strong></p>
+                </div>
+            </div>
+        </section>
+    <section class="page-content">
+        <h2 style="text-align: center; margin-bottom: 3rem;">Frequently Asked Questions</h2>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="background: white; border-left: 4px solid #00e5ff; padding: 2rem; margin-bottom: 1.5rem; border-radius: 8px;">
+                <h3 style="color: #000; margin-bottom: 0.8rem;">What's included in the free consultation?</h3>
+                <p style="color: #666;">A 30-minute call to discuss your project goals, technical requirements, timeline, and budget. We'll provide a high-level assessment and next steps if there's a fit.</p>
+            </div>
+
+            <div style="background: white; border-left: 4px solid #00e5ff; padding: 2rem; margin-bottom: 1.5rem; border-radius: 8px;">
+                <h3 style="color: #000; margin-bottom: 0.8rem;">How long does a typical project take?</h3>
+                <p style="color: #666;">Most projects range from 4-16 weeks depending on complexity. Simple MVPs: 4-8 weeks. Medium complexity: 8-12 weeks. Complex enterprise systems: 12-16+ weeks.</p>
+            </div>
+
+            <div style="background: white; border-left: 4px solid #00e5ff; padding: 2rem; margin-bottom: 1.5rem; border-radius: 8px;">
+                <h3 style="color: #000; margin-bottom: 0.8rem;">What does the pricing look like?</h3>
+                <p style="color: #666;">We offer fixed-rate project pricing based on scope. Typical range: $25K-$200K depending on complexity, team size, and duration. All pricing is transparent—no hidden fees.</p>
+            </div>
+
+            <div style="background: white; border-left: 4px solid #00e5ff; padding: 2rem; margin-bottom: 1.5rem; border-radius: 8px;">
+                <h3 style="color: #000; margin-bottom: 0.8rem;">Do you sign NDAs and IP agreements?</h3>
+                <p style="color: #666;">Yes. All intellectual property belongs to you. We sign NDAs as standard practice. Enterprise security reviews (SOC2, HIPAA, GDPR) available.</p>
+            </div>
+
+            <div style="background: white; border-left: 4px solid #00e5ff; padding: 2rem; margin-bottom: 1.5rem; border-radius: 8px;">
+                <h3 style="color: #000; margin-bottom: 0.8rem;">What happens after the project is done?</h3>
+                <p style="color: #666;">We provide full documentation, code handover, and 30-day post-launch support included. Optional: ongoing maintenance contracts, feature additions, or continued scaling.</p>
+            </div>
+
+            <div style="background: white; border-left: 4px solid #00e5ff; padding: 2rem; border-radius: 8px;">
+                <h3 style="color: #000; margin-bottom: 0.8rem;">Do you work with existing codebases?</h3>
+                <p style="color: #666;">Yes. Legacy system modernization, cloud migration, technical debt reduction—we've done it all. The first week is always a technical audit to understand existing code.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-section" style="margin-top: 4rem;">
+        <div class="cta-container">
+            <h2>Still Have Questions?</h2>
+            <p>Schedule a call and let's talk about your project.</p>
+            <button class="btn-primary" onclick="document.querySelector('form').scrollIntoView({behavior: 'smooth'});" style="width: auto; padding: 1rem 3rem;">Go to Form</button>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>DevForce</h3>
+                <p>Custom software development for startups and growing companies. Ship fast. Stay lean. Scale smart.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">Mobile Apps</a></li>
+                    <li><a href="services.html">AI & Automation</a></li>
+                    <li><a href="services.html">Cloud Solutions</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="gallery.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">NDA</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 DevForce. All rights reserved. | Trusted by 50+ startups worldwide.</p>
+        </div>
+    </footer>
+
+    <style>
+        select {
+            font-family: inherit;
+        }
+    </style>
+</body>
+</html>
+
+</section>
+
+<footer>© 2025 PrintMaster 3D. Все права защищены.</footer>
+</body>
+</html>
